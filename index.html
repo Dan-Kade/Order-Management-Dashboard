@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Management Dashboard</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <div class="header">
+        <h1>Order Dashboard</h1>
+        <p>
+          Monitor real-time status and customer details for current operations.
+        </p>
+      </div>
+
+      <div class="main-content clearfix">
+        <div class="sidebar">
+          <div class="sidebar-header">Key Customer Profiles</div>
+
+          <div class="customer-card">
+            <div class="avatar avatar-one"></div>
+            <div class="info">
+              <p class="name">Jane Rodriguez</p>
+              <p class="email">jane.rod@example.com</p>
+            </div>
+          </div>
+
+          <div class="customer-card">
+            <div class="avatar " "></div>
+            <div class="info">
+              <p class="name">Aiden Kim</p>
+              <p class="email">aiden.k@example.net</p>
+            </div>
+          </div>
+
+          <div class="customer-card">
+            <div class="avatar avatar-two"></div>
+            <div class="info">
+              <p class="name">Liam Singh</p>
+              <p class="email">liam.singh@example.org</p>
+            </div>
+          </div>
+
+          <div class="customer-card">
+            <div class="avatar" class="avatar-three"></div>
+            <div class="info">
+              <p class="name">Elena Moreau</p>
+              <p class="email">elena.m@example.co</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="list-container">
+          <h2>Recent Orders (4)</h2>
+
+          <ul class="order-list">
+            <li class="order-item clearfix">
+              <div class="item-col id" data-label="Order ID">#98765</div>
+              <div class="item-col date" data-label="Order Date">
+                2025-11-22
+              </div>
+              <div class="item-col total" data-label="Total">$450.99</div>
+              <div class="item-col customer" data-label="Customer">
+                <span class="name-text">Jane Rodriguez</span>
+              </div>
+              <div class="item-col status" data-label="Status">
+                <span class="status-label shipped">Shipped</span>
+              </div>
+            </li>
+
+            <li class="order-item clearfix">
+              <div class="item-col id" data-label="Order ID">#98764</div>
+              <div class="item-col date" data-label="Order Date">
+                2025-11-22
+              </div>
+              <div class="item-col total" data-label="Total">$120.50</div>
+              <div class="item-col customer" data-label="Customer">
+                <span class="name-text">Aiden Kim</span>
+              </div>
+              <div class="item-col status" data-label="Status">
+                <span class="status-label pending">Pending</span>
+              </div>
+            </li>
+
+            <li class="order-item clearfix">
+              <div class="item-col id" data-label="Order ID">#98763</div>
+              <div class="item-col date" data-label="Order Date">
+                2025-11-21
+              </div>
+              <div class="item-col total" data-label="Total">$99.00</div>
+              <div class="item-col customer" data-label="Customer">
+                <span class="name-text">Elena Moreau</span>
+              </div>
+              <div class="item-col status" data-label="Status">
+                <span class="status-label cancelled">Cancelled</span>
+              </div>
+            </li>
+
+            <li class="order-item clearfix">
+              <div class="item-col id" data-label="Order ID">#98762</div>
+              <div class="item-col date" data-label="Order Date">
+                2025-11-20
+              </div>
+              <div class="item-col total" data-label="Total">$1,200.00</div>
+              <div class="item-col customer" data-label="Customer">
+                <span class="name-text">Liam Singh</span>
+              </div>
+              <div class="item-col status" data-label="Status">
+                <span class="status-label shipped">Shipped</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="footer-content">
+        <p>
+          &copy; 2025 Dan'Kade Order System. All rights reserved. |
+          <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+        </p>
+        <p>Dashboard Version 1.0.1</p>
+      </div>
+    </footer>
+  </body>
+</html>
